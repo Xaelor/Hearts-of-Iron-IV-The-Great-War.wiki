@@ -10,3 +10,4 @@
 - Added Turnip Winter decisions (Perdem Dayi)
 - Fixed Qing advisors (Thanks to Xaelor)
 - Serbian general Živojin Misić no longer has lvl. 12 logistics (Thanks to Anony1200 & Xaelor)
+- Plock is now a Polish core finally (Thanks to Brunswick325 & Xaelor)
