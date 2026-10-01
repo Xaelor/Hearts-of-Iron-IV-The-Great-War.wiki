@@ -7,6 +7,7 @@
 - Added the Balkan League shared tree (Thanks to Xaelor)
 - Added the Portuguese tree (Thanks to the MSM Team)
 - Overhauled the AI (Thanks to Xaelor)
+- Reworked the map (Thanks to Xaelor & Perdem Dayi)
 - Added Turnip Winter decisions (Perdem Dayi)
 - Fixed Qing advisors (Thanks to Xaelor)
 - Serbian general Živojin Misić no longer has lvl. 12 logistics (Thanks to Anony1200 & Xaelor)
