@@ -14,3 +14,4 @@
 - Serbian general Živojin Misić no longer has lvl. 12 logistics (Thanks to Anony1200 & Xaelor)
 - Plock is now a Polish core finally (Thanks to Brunswick325 & Xaelor)
 - Added party names for Germany, Austria, Bosnia, Romania (Thanks to JohnMarx)
+- Fighters no longer have speed of 0 (Thanks to [benjaminschramm](https://steamcommunity.com/profiles/76561198014631934) & Xaelor)
