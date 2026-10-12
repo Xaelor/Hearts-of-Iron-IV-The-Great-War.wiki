@@ -1,6 +1,6 @@
 - Added the Foreign Affairs GUI and mechanics related to it including reworked peacedeals (Thanks to Xaelor)
 - Reworked Russian politics (Thanks to Xaelor)
-- Enhanced the Turkish tree (Thanks to Perdem Dayi)
+- Reworked the Ottoman tree (Thanks to Perdem Dayi)
 - Added the Qing economy tree (Thanks to Xaelor)
 - Added the Breton tree (Thanks to the MSM Team)
 - Expanded the German Interwar tree (Thanks to Xaelor)
