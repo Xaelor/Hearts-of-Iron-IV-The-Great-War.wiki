@@ -15,3 +15,4 @@
 - Plock is now a Polish core finally (Thanks to Brunswick325 & Xaelor)
 - Added party names for Germany, Austria, Bosnia, Romania (Thanks to JohnMarx)
 - Fighters no longer have speed of 0 (Thanks to [benjaminschramm](https://steamcommunity.com/profiles/76561198014631934) & Xaelor)
+- Memel is now a core of Germany (Thanks to Brunswick325 & Xaelor)
