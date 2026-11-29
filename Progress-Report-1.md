@@ -27,5 +27,21 @@ You also have the ODPA mechanic where you manage your debt.
 <img width="278" height="127" alt="{D5F22C80-2DD7-499E-8B13-4DA706657396}" src="https://github.com/user-attachments/assets/5d46728f-1f88-49b3-989a-a013c3f930a9" />
 
 # Russia
+_By Xaelor_  
 The Russian tree was unchanged basically since late 2016. That is really bad for a major like Russia. This tree fixes that. With this you also got a rework of the way Russian Revolution happens. Now you will have missions instead of randomly happening.
 <img width="806" height="487" alt="{5B31CD29-BB4E-449E-89CC-98BB1CA5038F}" src="https://github.com/user-attachments/assets/2b48f8bf-d6c5-4815-8b3a-574b7e85107d" />
+
+# Portugal
+_By the Megasubmod Team_  
+This is the most barebones content for Portugal. Either way better something than nothing.
+<img width="617" height="1114" alt="{BEB38E67-ACDD-44A7-811F-CAA99F8D8CFB}" src="https://github.com/user-attachments/assets/5efc8c0c-b922-426c-9492-d83eb999841c" />
+
+# Qing
+_By Xaelor_  
+Qing will now have a custom economy tree with a reworked way of the Xinhai Revolution happening. Now it's a mission instead of a randomly appearing event in 1911.
+<img width="765" height="769" alt="image" src="https://github.com/user-attachments/assets/67176345-ea37-4f99-abf4-21fcfdc2c7b0" />
+
+# Romania
+_By Segur_  
+This focus tree is very early in development but I'll show it anyways. Romania is one of the biggest Balkan countries and there were already multiple in-depth suggestions made about it so Segur decided to do it.
+<img width="777" height="513" alt="{91F6444E-E827-4391-9988-F82310CC2D8B}" src="https://github.com/user-attachments/assets/05f9b851-6052-4aeb-9ecf-a0be5913427b" />
