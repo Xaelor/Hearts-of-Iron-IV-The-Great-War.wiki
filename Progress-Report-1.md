@@ -60,3 +60,8 @@ Qing will now have a custom economy tree with a reworked way of the Xinhai Revol
 _By Segur_  
 This focus tree is very early in development but I'll show it anyways. Romania is one of the biggest Balkan countries and there were already multiple in-depth suggestions made about it so Segur decided to do it.
 <img width="777" height="513" alt="{91F6444E-E827-4391-9988-F82310CC2D8B}" src="https://github.com/user-attachments/assets/05f9b851-6052-4aeb-9ecf-a0be5913427b" />
+
+# Brittany
+_By Canadian Lemur_  
+A niche focus tree for Brittany playable when Germany occupies Brittany before the end of WW1 and wins it.
+<img width="838" height="491" alt="image" src="https://github.com/user-attachments/assets/4edbb760-bf80-4964-8407-f2509c516ba6" />
