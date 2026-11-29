@@ -2,12 +2,12 @@ Hello, this is the first "Progress Report" dev diary. Eight months ago I started
 # Ukraine
 _By Xaelor_
 This focus tree is quite special for me as this is my first focus tree that I still have saved to date. Back in the day I made it in 2022-2023 for an Endsieg submod I abandoned, but I decided to give it a new life in TGW. Content wise, it isn't very special in any way but it gets the job done.
-<img width="1403" height="864" alt="{C574F053-073C-4086-8EDF-644A0FD2C1B3}" src="https://github.com/user-attachments/assets/8a57b9bf-8916-4f90-83ee-1003e37d570d" />
+<img width="702" height="432" alt="{C574F053-073C-4086-8EDF-644A0FD2C1B3}" src="https://github.com/user-attachments/assets/8a57b9bf-8916-4f90-83ee-1003e37d570d" />
 
 # Hungarian Soviet Republic
 _By Sympathetic_
 This is the first focus tree ever made by Sympathetic. As the 1919 start date is the only thing that makes this mod viable in the modern age, it needs some love as well and this focus tree is the first step towards it.
-<img width="836" height="284" alt="image" src="https://github.com/user-attachments/assets/6d0d7ea9-424a-4ce7-99bd-cd49f3c863f1" />
+<img width="752" height="256" alt="image" src="https://github.com/user-attachments/assets/6d0d7ea9-424a-4ce7-99bd-cd49f3c863f1" />
 
 # Bulgaria
 _By Xaelor_
