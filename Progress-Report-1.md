@@ -1,4 +1,19 @@
 Hello, this is the first "Progress Report" dev diary. Eight months ago I started developing a major rework for Russia and the Qing and that quickly spiralled into something way bigger. In September, I also brought a few people together to help me out and a few submodders. I especially have to shout out Perdem Dayi here for his massive contributions to the Ottomans.
+
+# Foreign Affairs GUI
+_By Xaelor_
+This is the new main mechanic of the mod. It will contain a lot of Foreign Policy and War stuff. It is organized by categories and they are as following:
+1. Minor Actions
+2. Great War
+3. Balkan Powderkeg
+4. Scramble for Africa
+5. Sick Man of Europe
+6. Secund Smuta
+7. Century of Humiliation  
+One more might come in the future but we still haven't decided on that.  
+This will also include decisions for reworked peace deals although currently it's just the Treaty of Versailles. They will be way more dynamic than before.
+<img width="537" height="482" alt="{63602F14-2503-478D-AE8E-7FE2BB74611F}" src="https://github.com/user-attachments/assets/39b4db65-a1c0-4523-9635-2c3e2f4d08db" />
+
 # Ukraine
 _By Xaelor_  
 This focus tree is quite special for me as this is my first focus tree that I still have saved to date. Back in the day I made it in 2022-2023 for an Endsieg submod I abandoned, but I decided to give it a new life in TGW. Content wise, it isn't very special in any way but it gets the job done.
