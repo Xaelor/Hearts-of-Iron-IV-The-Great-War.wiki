@@ -1,4 +1,4 @@
-Hello, this is the first "Progress Report" dev diary. Eight months ago I started developing a major rework for Russia and the Qing and that quickly spiralled into something way bigger. In September, I also brought a few people together to help me out and a few submodders. I especially have to shout out Perdem Dayi here for his massive contributions to the Ottomans.
+Hello, this is the first "Progress Report" dev diary. Eight months ago I started developing a major rework for Russia and that quickly spiralled into something way bigger. In September, I also brought a few people together to help me out and a few submodders. I especially have to shout out Perdem Dayi here for his massive contributions to the Ottomans.
 
 # Foreign Affairs GUI
 _By Xaelor_
