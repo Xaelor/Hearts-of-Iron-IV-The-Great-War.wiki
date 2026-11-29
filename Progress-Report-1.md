@@ -25,3 +25,7 @@ Ottomans now have **by far** the **best** focus tree in the entire mod. This is 
 <img width="907" height="255" alt="image" src="https://github.com/user-attachments/assets/083f59bb-cc7d-4fbf-8924-b51f16da2dbc" />
 You also have the ODPA mechanic where you manage your debt.
 <img width="278" height="127" alt="{D5F22C80-2DD7-499E-8B13-4DA706657396}" src="https://github.com/user-attachments/assets/5d46728f-1f88-49b3-989a-a013c3f930a9" />
+
+# Russia
+The Russian tree was unchanged basically since late 2016. That is really bad for a major like Russia. This tree fixes that. With this you also got a rework of the way Russian Revolution happens. Now you will have missions instead of randomly happening.
+<img width="806" height="487" alt="{5B31CD29-BB4E-449E-89CC-98BB1CA5038F}" src="https://github.com/user-attachments/assets/2b48f8bf-d6c5-4815-8b3a-574b7e85107d" />
